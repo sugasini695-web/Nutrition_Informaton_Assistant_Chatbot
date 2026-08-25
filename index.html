@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrition Information Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <h1>🥗 Nutrition Information Assistant</h1>
+        <p>Ask questions about food, calories and nutrition.</p>
+      </div>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </header>
+
+    <section id="chat" class="chat">
+      <div class="bot message">
+        <b>Assistant:</b> Hello! Ask me a nutrition-related question.
+      </div>
+    </section>
+
+    <form id="chatForm" class="composer">
+      <input id="message" maxlength="4000" autocomplete="off"
+             placeholder="Example: How much protein is in 2 eggs?" required>
+      <button id="sendBtn" type="submit">Send</button>
+    </form>
+    <p id="status" class="status"></p>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
